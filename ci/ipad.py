@@ -33,6 +33,18 @@ try:
         for x, y in pts[1:]: A.append({'type': 'pointerMove', 'duration': 40, 'x': int(x), 'y': int(y)})
         A += [{'type': 'pause', 'duration': ms or 60}, {'type': 'pointerUp', 'button': 0}]
         call('POST', S + '/actions', {'actions': [{'type': 'pointer', 'id': 'f1', 'parameters': {'pointerType': 'touch'}, 'actions': A}]})
+    if WANT == ['sound']:                                                            # 对照：最简单的网页和游戏，各摸一下，看声音开没开
+        LOG = 'window.__n = {}; for (const k of ["pointerdown","pointerup","touchstart","touchend","click"]) addEventListener(k, e => { __n[k] = (__n[k] || 0) + 1; if (k === "touchend") __n.act = navigator.userActivation && navigator.userActivation.isActive; }, true);'
+        call('POST', S + '/url', {'url': 'https://example.com/'}); time.sleep(8)
+        js(LOG + 'addEventListener("touchend", () => { if (!window.__a) window.__a = new AudioContext(); __a.resume().then(() => __n.ok = 1, e => __n.bad = String(e)); }, true);')
+        for k in range(3):
+            touch([(400, 600)]); time.sleep(4); print('最简单的网页', k + 1, json.dumps(js('return {n: __n, state: window.__a && __a.state, t: window.__a && __a.currentTime, been: navigator.userActivation && navigator.userActivation.hasBeenActive}'), ensure_ascii=False), flush=True)
+        call('POST', S + '/url', {'url': URL + '?m=roll&seed=1'}); t0 = time.time()
+        while time.time() - t0 < 180 and not js('return !!(window.G && G.sceneReady)'): time.sleep(2)
+        js(LOG); time.sleep(3)
+        for k in range(4):
+            touch([(400, 600)]); time.sleep(4); print('游戏', k + 1, json.dumps(js('return {n: __n, state: G.audio.ctx && G.audio.ctx.state, t: G.audio.ctx && G.audio.ctx.currentTime, open: G.audio.unlocked, been: navigator.userActivation && navigator.userActivation.hasBeenActive, sess: navigator.audioSession && navigator.audioSession.type}'), ensure_ascii=False), flush=True)
+        shot('sound'); raise SystemExit(0)
     call('POST', S + '/url', {'url': URL}); t0 = time.time(); info = {}
     while time.time() - t0 < 180:
         try: info = js('return window.G ? {ready: !!G.sceneReady, scene: G.scene && G.scene.id, w: innerWidth, h: innerHeight, dpr: devicePixelRatio, ua: navigator.userAgent, scenes: Object.keys(G.scenes || {})} : {}')
