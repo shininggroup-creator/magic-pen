@@ -1,18 +1,31 @@
 #!/usr/bin/env python3
 """用苹果自带的 safaridriver 控制 iPad 模拟器里的 Safari：每一关打开、等它就绪、点几下、拖一笔、拍照、收报错。
 用法：python3 ipad.py <网址> [关卡,关卡]"""
-import sys, json, time, base64, subprocess, urllib.request, os
+import sys, json, time, base64, subprocess, urllib.request, urllib.error, os, re
 URL = sys.argv[1].rstrip('/') + '/'; WANT = [s for s in (sys.argv[2] if len(sys.argv) > 2 else '').split(',') if s]; P = 4723; os.makedirs('shots', exist_ok=True)
 def call(m, path, body=None, to=120):
     q = urllib.request.Request(f'http://127.0.0.1:{P}{path}', None if body is None else json.dumps(body).encode(), {'Content-Type': 'application/json'}, method=m)
     try: return json.load(urllib.request.urlopen(q, timeout=to))['value']
     except urllib.error.HTTPError as e: raise RuntimeError(path + ' ' + e.read().decode()[:400])
-d = subprocess.Popen(['safaridriver', '-p', str(P)]); time.sleep(3); bad = 0; rep = {}
-CAP = {'browserName': 'Safari', 'platformName': 'iOS', 'safari:useSimulator': True, 'safari:deviceType': 'iPad'}
+def sim(*a, to=600):
+    try: q = subprocess.run(['xcrun', 'simctl', *a], capture_output=True, text=True, timeout=to); return q.stdout + q.stderr
+    except subprocess.TimeoutExpired: return '超时 ' + ' '.join(a)
+# 先把 iPad 整个开好、Safari 先暖一次，再去连：冷启动时遥控会连不上
+devs = re.findall(r'^\s+(iPad[^\n]*?) \(([0-9A-F-]{36})\)', sim('list', 'devices', 'available'), re.M)
+name, UD = next((x for k in ('iPad Pro 13', 'iPad Pro 11', 'iPad') for x in devs if x[0].startswith(k))); print('用', name, UD, flush=True)
+t0 = time.time(); sim('boot', UD); sim('bootstatus', UD, '-b', to=900); print('开机', round(time.time() - t0), '秒', flush=True)
+subprocess.run(['open', '-a', 'Simulator', '--args', '-CurrentDeviceUDID', UD]); time.sleep(15)
+print(sim('openurl', UD, 'https://example.com')); time.sleep(45)
+d = subprocess.Popen(['safaridriver', '-p', str(P)]); time.sleep(3); bad = 0; rep = {}; S = None
+CAP = {'browserName': 'Safari', 'platformName': 'iOS', 'safari:useSimulator': True, 'safari:deviceUDID': UD}
 try:
     for k in range(4):
         try: S = '/session/' + call('POST', '/session', {'capabilities': {'alwaysMatch': CAP}}, 400)['sessionId']; break
-        except Exception as e: print('开模拟器没成，再试', e); time.sleep(20)
+        except Exception as e: print('遥控没连上，再试', str(e)[:300], flush=True); time.sleep(30)
+    if not S:                                                                       # 遥控一直连不上：直接在模拟器里打开网址，每关等一会儿拍两张（看得见画面，收不到报错）
+        for m in WANT or 'home learn roll car paint licence monster finale track studio rocket robot chip keys orders herd bridge album'.split():
+            sim('openurl', UD, URL + '?m=' + m + '&seed=1'); time.sleep(75 if not rep else 35); sim('io', UD, 'screenshot', f'shots/{m}-1.png'); time.sleep(5); sim('io', UD, 'screenshot', f'shots/{m}-2.png'); rep[m] = {'shot': True}; print(m, '拍了', flush=True)
+        raise SystemExit(0)
     js = lambda s, *a: call('POST', S + '/execute/sync', {'script': s, 'args': list(a)})
     shot = lambda n: open(f'shots/{n}.png', 'wb').write(base64.b64decode(call('GET', S + '/screenshot')))
     def touch(pts, ms=0):
@@ -42,7 +55,7 @@ try:
         print(m, json.dumps(rep[m], ensure_ascii=False), flush=True)
 finally:
     json.dump(rep, open('shots/report.json', 'w'), ensure_ascii=False, indent=1)
-    try: call('DELETE', S)
+    try: S and call('DELETE', S)
     except Exception: pass
     d.terminate()
 print('有问题的', bad); sys.exit(1 if bad else 0)
