@@ -33,17 +33,25 @@ try:
         for x, y in pts[1:]: A.append({'type': 'pointerMove', 'duration': 40, 'x': int(x), 'y': int(y)})
         A += [{'type': 'pause', 'duration': ms or 60}, {'type': 'pointerUp', 'button': 0}]
         call('POST', S + '/actions', {'actions': [{'type': 'pointer', 'id': 'f1', 'parameters': {'pointerType': 'touch'}, 'actions': A}]})
-    if WANT == ['sound']:                                                            # 对照：最简单的网页和游戏，各摸一下，看声音开没开
-        LOG = 'window.__n = {}; for (const k of ["pointerdown","pointerup","touchstart","touchend","click"]) addEventListener(k, e => { __n[k] = (__n[k] || 0) + 1; if (k === "touchend") __n.act = navigator.userActivation && navigator.userActivation.isActive; }, true);'
-        call('POST', S + '/url', {'url': 'https://example.com/'}); time.sleep(8)
-        js(LOG + 'addEventListener("touchend", () => { if (!window.__a) window.__a = new AudioContext(); __a.resume().then(() => __n.ok = 1, e => __n.bad = String(e)); }, true);')
-        for k in range(3):
-            touch([(400, 600)]); time.sleep(4); print('最简单的网页', k + 1, json.dumps(js('return {n: __n, state: window.__a && __a.state, t: window.__a && __a.currentTime, been: navigator.userActivation && navigator.userActivation.hasBeenActive}'), ensure_ascii=False), flush=True)
-        call('POST', S + '/url', {'url': URL + '?m=roll&seed=1'}); t0 = time.time()
-        while time.time() - t0 < 180 and not js('return !!(window.G && G.sceneReady)'): time.sleep(2)
-        js(LOG); time.sleep(3)
-        for k in range(4):
-            touch([(400, 600)]); time.sleep(4); print('游戏', k + 1, json.dumps(js('return {n: __n, state: G.audio.ctx && G.audio.ctx.state, t: G.audio.ctx && G.audio.ctx.currentTime, open: G.audio.unlocked, been: navigator.userActivation && navigator.userActivation.hasBeenActive, sess: navigator.audioSession && navigator.audioSession.type}'), ensure_ascii=False), flush=True)
+    if WANT and WANT[0] == 'sound':                                                  # 对照：同一台机器上，简单网页（不抢手指 / 抢手指 / 前几下不抢）和游戏，各摸几下，看声音开没开
+        LOG = """window.__n = {}; window.__st = []; for (const k of ["pointerdown","pointerup","touchstart","touchend","click"]) addEventListener(k, e => { __n[k] = (__n[k] || 0) + 1; }, true);
+          window.__go = () => { if (!window.__a) { window.__a = new AudioContext(); __a.onstatechange = () => __st.push(__a.state); } const o = __a.createOscillator(); o.connect(__a.destination); o.start(); o.stop(__a.currentTime + .1); if (__a.state !== 'running') __a.resume().then(() => __st.push('ok'), e => __st.push(String(e))); };"""
+        READ = 'const a = window.__a || (window.G && G.audio.ctx); return {n: window.__n, st: window.__st, state: a && a.state, t: a && a.currentTime, been: navigator.userActivation && navigator.userActivation.hasBeenActive}'
+        def taps(name, n=3):
+            for k in range(n):
+                try: c0 = js('return (__n.touchend || 0)')
+                except Exception: c0 = 0
+                touch([(400, 600)]); t = time.time()
+                while time.time() - t < 45 and js('return (__n.touchend || 0)') <= c0: time.sleep(1)
+                time.sleep(5); print('对照', name, k + 1, json.dumps(js(READ), ensure_ascii=False), flush=True)
+        for name, extra in (('简单网页，不抢手指', ''),
+                            ('简单网页，抢手指', 'for (const k of ["touchstart","pointerdown"]) addEventListener(k, e => e.preventDefault(), {passive: false});')):
+            call('POST', S + '/url', {'url': 'https://example.com/?' + str(len(extra))}); time.sleep(20)
+            js(LOG + 'addEventListener("touchend", __go, true);' + extra); taps(name)
+        for u in (WANT[1:] and [URL + WANT[1] + '/'] or [URL]):
+            call('POST', S + '/url', {'url': u + '?m=roll&seed=1'}); t0 = time.time()
+            while time.time() - t0 < 240 and not js('return !!(window.G && G.sceneReady)'): time.sleep(2)
+            js(LOG); time.sleep(8); taps('游戏 ' + u[-12:], 4)
         shot('sound'); raise SystemExit(0)
     call('POST', S + '/url', {'url': URL}); t0 = time.time(); info = {}
     while time.time() - t0 < 180:

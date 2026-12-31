@@ -12,6 +12,7 @@ jobs:
       - uses: actions/checkout@v4
       - run: xcrun simctl list devices available | grep -i ipad | head -20
       - run: sudo safaridriver --enable
+      - run: (python3 -m http.server 8000 >/dev/null 2>&1 &) ; sleep 2
       - run: python3 ci/ipad.py "${{ inputs.url }}" "${{ inputs.scenes }}"
       - uses: actions/upload-artifact@v4
         if: always()
