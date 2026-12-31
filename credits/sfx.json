@@ -1,0 +1,1688 @@
+{
+ "summary": "Sound effects for Magic Pen. Only CC0 (Kenney) sources and original in-house synthesis. Kenney credit is not required by CC0 but is given anyway.",
+ "licencesChecked": {
+  "kenney": "Each pack page (kenney.nl/assets/<pack>) links the CC0 1.0 deed; each pack zip contains License.txt stating CC0. Checked 2026-12-29.",
+  "cc0Deed": "https://creativecommons.org/publicdomain/zero/1.0/ (opened 2026-12-29)"
+ },
+ "files": [
+  {
+   "file": "public/sfx/draw_pencil_loop.m4a",
+   "title": "graphite pencil scratching on paper, pitch by speed",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/draw_marker_loop.m4a",
+   "title": "felt-tip marker gliding with a soft squeak",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/draw_crayon_loop.m4a",
+   "title": "waxy crayon, chunky and grainy",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/draw_brush_loop.m4a",
+   "title": "soft wet paint brush swish",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/draw_spray_loop.m4a",
+   "title": "spray paint can hiss",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/paper_rustle.m4a",
+   "title": "sheet of paper rustling",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/paper_flip.m4a",
+   "title": "page flip",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/rpg-audio"
+   ],
+   "originalFiles": [
+    {
+     "pack": "RPG Audio",
+     "originalFile": "bookFlip2.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/paper_tear.m4a",
+   "title": "paper ripping",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/tape_rip.m4a",
+   "title": "sticky tape pulled off the roll",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/pop_1.m4a",
+   "title": "drawing turns into a toy: squeak-POP-sparkle (bright)",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/pop_2.m4a",
+   "title": "drawing turns into a toy: lower, chunkier pop",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/pop_3.m4a",
+   "title": "drawing turns into a toy: quick squeaky pop",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/pop_4.m4a",
+   "title": "drawing turns into a toy: big balloon pop",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/pop_5.m4a",
+   "title": "drawing turns into a toy: twinkly pop",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/ui_tap.m4a",
+   "title": "light plastic tap",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/casino-audio"
+   ],
+   "originalFiles": [
+    {
+     "pack": "Casino Audio",
+     "originalFile": "chip-lay-1.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/ui_button.m4a",
+   "title": "chunky toy button press",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/ui-audio"
+   ],
+   "originalFiles": [
+    {
+     "pack": "UI Audio",
+     "originalFile": "click1.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/ui_toggle_on.m4a",
+   "title": "mechanical toggle switch on",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/ui-audio"
+   ],
+   "originalFiles": [
+    {
+     "pack": "UI Audio",
+     "originalFile": "switch7.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/ui_toggle_off.m4a",
+   "title": "mechanical toggle switch off (lower)",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/ui-audio"
+   ],
+   "originalFiles": [
+    {
+     "pack": "UI Audio",
+     "originalFile": "switch7.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/ui_drag.m4a",
+   "title": "pick up / slide a card-like item",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/casino-audio"
+   ],
+   "originalFiles": [
+    {
+     "pack": "Casino Audio",
+     "originalFile": "card-slide-1.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/ui_drop.m4a",
+   "title": "put an item down",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/casino-audio"
+   ],
+   "originalFiles": [
+    {
+     "pack": "Casino Audio",
+     "originalFile": "card-place-1.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/ui_snap.m4a",
+   "title": "piece clicks into place",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/casino-audio"
+   ],
+   "originalFiles": [
+    {
+     "pack": "Casino Audio",
+     "originalFile": "chips-collide-1.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/ui_stamp.m4a",
+   "title": "rubber stamp thump on paper",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/undo_rewind.m4a",
+   "title": "tape-rewind chirp for undo",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/redo_forward.m4a",
+   "title": "fast-forward zip for redo",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/copy_kachunk.m4a",
+   "title": "copy: mechanical ka-chunk",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/rpg-audio"
+   ],
+   "originalFiles": [
+    {
+     "pack": "RPG Audio",
+     "originalFile": "metalLatch.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/paste_plop.m4a",
+   "title": "paste: juicy plop",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/zoom_in.m4a",
+   "title": "zoom in whoosh (rising)",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/zoom_out.m4a",
+   "title": "zoom out whoosh (falling)",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/color_drop.m4a",
+   "title": "paint drop splash on paper",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/bucket_fill.m4a",
+   "title": "paint bucket pour and glug",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/eraser_rub_loop.m4a",
+   "title": "rubber eraser rubbing back and forth",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/eraser_crumbs.m4a",
+   "title": "eraser crumbs pattering",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/block_knock_1.m4a",
+   "title": "single wooden toy block knock",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/impact-sounds"
+   ],
+   "originalFiles": [
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_light_000.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/block_knock_2.m4a",
+   "title": "single wooden toy block knock",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/impact-sounds"
+   ],
+   "originalFiles": [
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_light_001.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/block_knock_3.m4a",
+   "title": "single wooden toy block knock",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/impact-sounds"
+   ],
+   "originalFiles": [
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_light_002.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/block_knock_4.m4a",
+   "title": "single wooden toy block knock",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/impact-sounds"
+   ],
+   "originalFiles": [
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_light_003.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/block_knock_5.m4a",
+   "title": "single wooden toy block knock",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/impact-sounds"
+   ],
+   "originalFiles": [
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_light_004.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/block_knock_6.m4a",
+   "title": "single wooden toy block knock",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/impact-sounds"
+   ],
+   "originalFiles": [
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_medium_000.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/block_knock_7.m4a",
+   "title": "single wooden toy block knock",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/impact-sounds"
+   ],
+   "originalFiles": [
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_medium_001.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/block_knock_8.m4a",
+   "title": "single wooden toy block knock",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/impact-sounds"
+   ],
+   "originalFiles": [
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_medium_002.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/tower_collapse_1.m4a",
+   "title": "block tower tumbles (small)",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/impact-sounds"
+   ],
+   "originalFiles": [
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPlank_medium_000.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPlank_medium_001.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPlank_medium_002.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPlank_medium_003.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPlank_medium_004.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_heavy_000.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_heavy_001.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_heavy_002.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_heavy_003.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_heavy_004.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_light_000.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_light_001.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_light_002.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_light_003.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_light_004.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_medium_000.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_medium_001.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_medium_002.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_medium_003.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_medium_004.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/tower_collapse_2.m4a",
+   "title": "block tower tumbles (medium)",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/impact-sounds"
+   ],
+   "originalFiles": [
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPlank_medium_000.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPlank_medium_001.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPlank_medium_002.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPlank_medium_003.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPlank_medium_004.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_heavy_000.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_heavy_001.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_heavy_002.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_heavy_003.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_heavy_004.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_light_000.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_light_001.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_light_002.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_light_003.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_light_004.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_medium_000.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_medium_001.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_medium_002.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_medium_003.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_medium_004.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/tower_collapse_3.m4a",
+   "title": "block tower crashes (big)",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/impact-sounds"
+   ],
+   "originalFiles": [
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPlank_medium_000.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPlank_medium_001.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPlank_medium_002.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPlank_medium_003.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPlank_medium_004.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_heavy_000.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_heavy_001.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_heavy_002.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_heavy_003.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_heavy_004.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_light_000.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_light_001.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_light_002.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_light_003.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_light_004.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_medium_000.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_medium_001.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_medium_002.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_medium_003.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_medium_004.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/ball_roll_loop.m4a",
+   "title": "ball rolling on the wooden desk",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/bowling_pins_1.m4a",
+   "title": "ball knocks a few pins",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/impact-sounds"
+   ],
+   "originalFiles": [
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPlank_medium_000.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPlank_medium_001.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPlank_medium_002.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPlank_medium_003.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPlank_medium_004.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_heavy_001.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_medium_000.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_medium_001.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_medium_002.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_medium_003.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_medium_004.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/bowling_pins_2.m4a",
+   "title": "ball knocks most pins",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/impact-sounds"
+   ],
+   "originalFiles": [
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPlank_medium_000.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPlank_medium_001.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPlank_medium_002.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPlank_medium_003.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPlank_medium_004.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_heavy_001.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_medium_000.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_medium_001.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_medium_002.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_medium_003.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_medium_004.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/bowling_pins_3.m4a",
+   "title": "STRIKE: all the pins clatter",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/impact-sounds"
+   ],
+   "originalFiles": [
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPlank_medium_000.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPlank_medium_001.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPlank_medium_002.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPlank_medium_003.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPlank_medium_004.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_heavy_001.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_medium_000.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_medium_001.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_medium_002.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_medium_003.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactWood_medium_004.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/car_motor_idle_loop.m4a",
+   "title": "toy car motor idling: brrrum",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/car_motor_mid_loop.m4a",
+   "title": "toy car motor cruising",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/car_motor_high_loop.m4a",
+   "title": "toy car motor flat out",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/car_skid.m4a",
+   "title": "tyre skid squeal",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/car_horn_1.m4a",
+   "title": "toy horn: beep-beep",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/car_horn_2.m4a",
+   "title": "squeeze bulb horn: honk",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/car_horn_3.m4a",
+   "title": "happy toot-toot-TOOT horn",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/car_jump.m4a",
+   "title": "springy boing for a jump",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/car_land.m4a",
+   "title": "car lands with a bouncy thud",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/impact-sounds"
+   ],
+   "originalFiles": [
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPlate_light_000.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactSoft_heavy_000.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/bridge_creak.m4a",
+   "title": "wooden bridge creak",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/rpg-audio"
+   ],
+   "originalFiles": [
+    {
+     "pack": "RPG Audio",
+     "originalFile": "creak1.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/plank_place.m4a",
+   "title": "plank placed down",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/impact-sounds"
+   ],
+   "originalFiles": [
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPlank_medium_000.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/water_splash.m4a",
+   "title": "toy falls in the water: splash and bubbles",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/rocket_ignite.m4a",
+   "title": "rocket ignition: click-click-FWOOMP",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/rocket_thrust_loop.m4a",
+   "title": "rocket thrust roar",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/rocket_land.m4a",
+   "title": "rocket touches down: thrust fades, thump, hiss",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/impact-sounds"
+   ],
+   "originalFiles": [
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactSoft_heavy_001.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/monster_roar_1.m4a",
+   "title": "goofy RAWR that ends with a cute squeak",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/monster_roar_2.m4a",
+   "title": "blubbery lip-flap roar: blblblbl",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/monster_roar_3.m4a",
+   "title": "baby monster squeaky rarr!",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/monster_roar_4.m4a",
+   "title": "sleepy yawn-roar with a hiccup",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/monster_roar_5.m4a",
+   "title": "grumble then a silly RAH!",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/monster_step_1.m4a",
+   "title": "monster footstep: stomp",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/impact-sounds"
+   ],
+   "originalFiles": [
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactSoft_heavy_002.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/monster_step_2.m4a",
+   "title": "monster footstep: stomp (variant)",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/impact-sounds"
+   ],
+   "originalFiles": [
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactSoft_heavy_003.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/monster_step_3.m4a",
+   "title": "monster footstep: stomp (variant)",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/impact-sounds"
+   ],
+   "originalFiles": [
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactSoft_heavy_004.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/monster_munch_1.m4a",
+   "title": "crunchy munch-munch",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/monster_munch_2.m4a",
+   "title": "big CHOMP and nom",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/monster_burp.m4a",
+   "title": "big silly burp",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/dino_call_1.m4a",
+   "title": "trumpet dino honk",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/dino_call_2.m4a",
+   "title": "little dino chirp-chirp-chirp",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/dino_call_3.m4a",
+   "title": "big friendly dino hoot: whoo-oomp",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/dino_call_4.m4a",
+   "title": "squeaky toy dino reee!",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/dino_stampede_loop.m4a",
+   "title": "herd of toy dinosaurs thundering past",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/impact-sounds"
+   ],
+   "originalFiles": [
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "footstep_wood_000.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "footstep_wood_001.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "footstep_wood_002.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "footstep_wood_003.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "footstep_wood_004.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactSoft_heavy_000.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactSoft_heavy_001.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactSoft_heavy_002.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactSoft_heavy_003.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactSoft_heavy_004.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/robot_servo_1.m4a",
+   "title": "servo whirr up",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/robot_servo_2.m4a",
+   "title": "servo whirr down",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/robot_servo_3.m4a",
+   "title": "servo double-twitch",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/robot_servo_4.m4a",
+   "title": "long arm swing servo",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/robot_servo_5.m4a",
+   "title": "wobbly head-turn servo",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/robot_power_up.m4a",
+   "title": "robot powers up with a rising hum and ding",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/robot_clang_1.m4a",
+   "title": "robot punch: tin clang",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/impact-sounds"
+   ],
+   "originalFiles": [
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactMetal_heavy_000.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPunch_medium_000.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/robot_clang_2.m4a",
+   "title": "robot punch: clonk",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/impact-sounds"
+   ],
+   "originalFiles": [
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactMetal_heavy_001.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPunch_medium_001.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/robot_clang_3.m4a",
+   "title": "robot punch: big bong",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/impact-sounds"
+   ],
+   "originalFiles": [
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactMetal_heavy_002.ogg"
+    },
+    {
+     "pack": "Impact Sounds",
+     "originalFile": "impactPunch_heavy_000.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/zap_1.m4a",
+   "title": "short electric zap",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/zap_2.m4a",
+   "title": "crackly electric zap",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/zap_3.m4a",
+   "title": "big buzzy zap",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/lamp_on.m4a",
+   "title": "lamp switches on with a warm hum swell",
+   "author": "Kenney (www.kenney.nl); trimmed/edited/layered by the Magic Pen team",
+   "source": [
+    "https://kenney.nl/assets/ui-audio"
+   ],
+   "originalFiles": [
+    {
+     "pack": "UI Audio",
+     "originalFile": "switch3.ogg"
+    }
+   ],
+   "licence": "CC0 1.0 Universal (public domain dedication)",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "modified": true
+  },
+  {
+   "file": "public/sfx/power_hum_loop.m4a",
+   "title": "circuit power hum",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/camera_shutter.m4a",
+   "title": "camera shutter click-clack",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/sticker_stamp.m4a",
+   "title": "sticker peel and slap",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/medal.m4a",
+   "title": "shiny medal: bright chime with shimmer",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/star_1.m4a",
+   "title": "star collect note 1 of 8 (C major scale, C6 up)",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/star_2.m4a",
+   "title": "star collect note 2 of 8 (C major scale, C6 up)",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/star_3.m4a",
+   "title": "star collect note 3 of 8 (C major scale, C6 up)",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/star_4.m4a",
+   "title": "star collect note 4 of 8 (C major scale, C6 up)",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/star_5.m4a",
+   "title": "star collect note 5 of 8 (C major scale, C6 up)",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/star_6.m4a",
+   "title": "star collect note 6 of 8 (C major scale, C6 up)",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/star_7.m4a",
+   "title": "star collect note 7 of 8 (C major scale, C6 up)",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/star_8.m4a",
+   "title": "star collect note 8 of 8 (C major scale, C6 up)",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/win_1.m4a",
+   "title": "level win: xylophone run and sparkle",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/win_2.m4a",
+   "title": "level win: toy trumpet fanfare da-da-da-DAAA",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/win_3.m4a",
+   "title": "level win: ta-DA! chords with sparkle",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/try_again_1.m4a",
+   "title": "funny slide whistle down-and-up: whooo-oop?",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/try_again_2.m4a",
+   "title": "springy bwomp-bwomp",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/try_again_3.m4a",
+   "title": "cute kazoo uh-oh",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/smudge_giggle_1.m4a",
+   "title": "Smudge the eraser: squeaky rubber giggle (synthesised, not a voice)",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  },
+  {
+   "file": "public/sfx/smudge_giggle_2.m4a",
+   "title": "Smudge the eraser: cheeky quick squeak-giggle (synthesised)",
+   "author": "Magic Pen team (original synthesis, tools/sfx/sounds.py)",
+   "source": "generated in-house with Python/numpy (no samples)",
+   "licence": "Original work owned by the project; no third-party material",
+   "licenceUrl": null,
+   "modified": false
+  }
+ ]
+}

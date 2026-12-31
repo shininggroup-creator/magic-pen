@@ -1,0 +1,1022 @@
+{
+ "note": "Every shipped prop, texture and HDRI. CC BY 3.0 entries need visible credit in the app credits screen.",
+ "loader_note": "GLBs use EXT_meshopt_compression: GLTFLoader.setMeshoptDecoder(MeshoptDecoder) from three/examples/jsm/libs/meshopt_decoder.module.js. Textures: <name>_col (sRGB), _nor (OpenGL normal), _arm (R=AO, G=roughness, B=metalness; use as aoMap+roughnessMap+metalnessMap).",
+ "files": [
+  {
+   "file": "public/props/desk_lamp.glb",
+   "title": "Desk Lamp Arm 01",
+   "author": "Yann Kervran, Kuutti Siitonen",
+   "source": "https://polyhaven.com/a/desk_lamp_arm_01",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed"
+  },
+  {
+   "file": "public/props/rubber_duck.glb",
+   "title": "Rubber Duck Toy",
+   "author": "Plat251",
+   "source": "https://polyhaven.com/a/rubber_duck_toy",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed"
+  },
+  {
+   "file": "public/props/books_set.glb",
+   "title": "Book Encyclopedia Set 01",
+   "author": "John Malcolm",
+   "source": "https://polyhaven.com/a/book_encyclopedia_set_01",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed"
+  },
+  {
+   "file": "public/props/pencils_pot.glb",
+   "title": "Stationery Supplies",
+   "author": "Mateusz Sadek",
+   "source": "https://polyhaven.com/a/stationery_supplies",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed"
+  },
+  {
+   "file": "public/props/circuit_board.glb",
+   "title": "Circuit Board",
+   "author": "Benny Weimer",
+   "source": "https://polyhaven.com/a/circuit_board",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed"
+  },
+  {
+   "file": "public/props/screwdriver.glb",
+   "title": "Screwdriver",
+   "author": "PierreB3D",
+   "source": "https://polyhaven.com/a/screwdriver",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed"
+  },
+  {
+   "file": "public/props/magnifier.glb",
+   "title": "Magnifying Glass 01",
+   "author": "Nazar Borodavka",
+   "source": "https://polyhaven.com/a/magnifying_glass_01",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed"
+  },
+  {
+   "file": "public/props/tape_measure.glb",
+   "title": "Measuring Tape 01",
+   "author": "Kuutti Siitonen",
+   "source": "https://polyhaven.com/a/measuring_tape_01",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed"
+  },
+  {
+   "file": "public/props/plant_small.glb",
+   "title": "Potted Plant 04",
+   "author": "James Ray Cock",
+   "source": "https://polyhaven.com/a/potted_plant_04",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed"
+  },
+  {
+   "file": "public/props/rock_a.glb",
+   "title": "Rock 07",
+   "author": "Jenelle van Heerden",
+   "source": "https://polyhaven.com/a/rock_07",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed"
+  },
+  {
+   "file": "public/props/rock_b.glb",
+   "title": "Rock 09",
+   "author": "Jenelle van Heerden",
+   "source": "https://polyhaven.com/a/rock_09",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed"
+  },
+  {
+   "file": "public/props/moon_rock.glb",
+   "title": "Moon Rock 01",
+   "author": "Greg Zaal, Rico Cilliers, Jenelle van Heerden, Dario Barresi",
+   "source": "https://polyhaven.com/a/moon_rock_01",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed"
+  },
+  {
+   "file": "public/props/chess_set.glb",
+   "title": "Chess Set",
+   "author": "Riley Queen",
+   "source": "https://polyhaven.com/a/chess_set",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed"
+  },
+  {
+   "file": "public/props/alarm_clock.glb",
+   "title": "Alarm Clock 01",
+   "author": "Yann Kervran, James Ray Cock",
+   "source": "https://polyhaven.com/a/alarm_clock_01",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed"
+  },
+  {
+   "file": "public/props/lightbulb.glb",
+   "title": "Lightbulb 01",
+   "author": "Josh Dean",
+   "source": "https://polyhaven.com/a/lightbulb_01",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed"
+  },
+  {
+   "file": "public/props/sticky_notes.glb",
+   "title": "Office Notepads",
+   "author": "Ulan Cabanilla",
+   "source": "https://polyhaven.com/a/office_notepads",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed"
+  },
+  {
+   "file": "public/props/cardboard_box.glb",
+   "title": "Cardboard Box 01",
+   "author": "Rahul Chaudhary",
+   "source": "https://polyhaven.com/a/cardboard_box_01",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed"
+  },
+  {
+   "file": "public/props/compass.glb",
+   "title": "Seadogs Compass",
+   "author": "Benny Weimer",
+   "source": "https://polyhaven.com/a/seadogs_compass",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed"
+  },
+  {
+   "file": "public/props/multimeter.glb",
+   "title": "Retro Multimeter",
+   "author": "elli moeller",
+   "source": "https://polyhaven.com/a/retro_multimeter",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed"
+  },
+  {
+   "file": "public/props/baseball.glb",
+   "title": "Baseball 01",
+   "author": "Rico Cilliers",
+   "source": "https://polyhaven.com/a/baseball_01",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed"
+  },
+  {
+   "file": "public/props/apple.glb",
+   "title": "Food Apple 01",
+   "author": "Oliver Harries",
+   "source": "https://polyhaven.com/a/food_apple_01",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed"
+  },
+  {
+   "file": "public/props/wooden_elephant.glb",
+   "title": "Carved Wooden Elephant",
+   "author": "Greg Zaal",
+   "source": "https://polyhaven.com/a/carved_wooden_elephant",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed"
+  },
+  {
+   "file": "public/props/pliers.glb",
+   "title": "Pliers",
+   "author": "PierreB3D",
+   "source": "https://polyhaven.com/a/pliers",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed"
+  },
+  {
+   "file": "public/props/pocket_watch.glb",
+   "title": "Pocket Watch",
+   "author": "PierreB3D",
+   "source": "https://polyhaven.com/a/pocket_watch",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed"
+  },
+  {
+   "file": "public/props/clay_pot.glb",
+   "title": "Planter Pot Clay",
+   "author": "Amal Kumar",
+   "source": "https://polyhaven.com/a/planter_pot_clay",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed"
+  },
+  {
+   "file": "public/props/wooden_crate.glb",
+   "title": "Wooden Crate 01",
+   "author": "James Ray Cock",
+   "source": "https://polyhaven.com/a/wooden_crate_01",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed"
+  },
+  {
+   "file": "public/props/garden_gnome.glb",
+   "title": "Garden Gnome",
+   "author": "Bhargav Kubal",
+   "source": "https://polyhaven.com/a/garden_gnome",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed"
+  },
+  {
+   "file": "public/props/horse_statue.glb",
+   "title": "Horse Statue 01",
+   "author": "Rico Cilliers",
+   "source": "https://polyhaven.com/a/horse_statue_01",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed"
+  },
+  {
+   "file": "public/props/space_instrument.glb",
+   "title": "Vintage Spacecraft Instrument",
+   "author": "Michał Wiśniewski",
+   "source": "https://polyhaven.com/a/vintage_spacecraft_instrument",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed"
+  },
+  {
+   "file": "public/props/spray_cans.glb",
+   "title": "Spray Paint Bottles",
+   "author": "James Ray Cock",
+   "source": "https://polyhaven.com/a/spray_paint_bottles",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed"
+  },
+  {
+   "file": "public/props/notebook.glb",
+   "title": "Binder Notebook",
+   "author": "DaDrood",
+   "source": "https://polyhaven.com/a/binder_notebook",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed"
+  },
+  {
+   "file": "public/props/toy_racer.glb",
+   "title": "toy-car-kit / vehicle-racer",
+   "author": "Kenney (www.kenney.nl)",
+   "source": "https://kenney.nl/assets/toy-car-kit",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/toy_monster_truck.glb",
+   "title": "toy-car-kit / vehicle-monster-truck",
+   "author": "Kenney (www.kenney.nl)",
+   "source": "https://kenney.nl/assets/toy-car-kit",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/toy_truck.glb",
+   "title": "toy-car-kit / vehicle-truck",
+   "author": "Kenney (www.kenney.nl)",
+   "source": "https://kenney.nl/assets/toy-car-kit",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/toy_vintage_racer.glb",
+   "title": "toy-car-kit / vehicle-vintage-racer",
+   "author": "Kenney (www.kenney.nl)",
+   "source": "https://kenney.nl/assets/toy-car-kit",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/toy_suv.glb",
+   "title": "toy-car-kit / vehicle-suv",
+   "author": "Kenney (www.kenney.nl)",
+   "source": "https://kenney.nl/assets/toy-car-kit",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/toy_cone.glb",
+   "title": "toy-car-kit / item-cone",
+   "author": "Kenney (www.kenney.nl)",
+   "source": "https://kenney.nl/assets/toy-car-kit",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/finish_gate.glb",
+   "title": "toy-car-kit / gate-finish",
+   "author": "Kenney (www.kenney.nl)",
+   "source": "https://kenney.nl/assets/toy-car-kit",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/toy_tree.glb",
+   "title": "toy-car-kit / tree",
+   "author": "Kenney (www.kenney.nl)",
+   "source": "https://kenney.nl/assets/toy-car-kit",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/train_engine.glb",
+   "title": "train-kit / train-locomotive-a",
+   "author": "Kenney (www.kenney.nl)",
+   "source": "https://kenney.nl/assets/train-kit",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/train_wagon_box.glb",
+   "title": "train-kit / train-carriage-box",
+   "author": "Kenney (www.kenney.nl)",
+   "source": "https://kenney.nl/assets/train-kit",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/train_wagon_tank.glb",
+   "title": "train-kit / train-carriage-tank",
+   "author": "Kenney (www.kenney.nl)",
+   "source": "https://kenney.nl/assets/train-kit",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/toy_rocket.glb",
+   "title": "space-kit / rocket_baseA + rocket_fuelA + rocket_sidesA + rocket_topA",
+   "author": "Kenney (www.kenney.nl)",
+   "source": "https://kenney.nl/assets/space-kit",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/toy_astronaut.glb",
+   "title": "space-kit / astronautA",
+   "author": "Kenney (www.kenney.nl)",
+   "source": "https://kenney.nl/assets/space-kit",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/toy_rover.glb",
+   "title": "space-kit / rover",
+   "author": "Kenney (www.kenney.nl)",
+   "source": "https://kenney.nl/assets/space-kit",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/dino_trex.glb",
+   "title": "T-Rex",
+   "author": "Quaternius",
+   "source": "https://poly.pizza/m/UYtneO5FpF",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution_required": false,
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/dino_raptor.glb",
+   "title": "Velociraptor",
+   "author": "Quaternius",
+   "source": "https://poly.pizza/m/cnlGH2UcDd",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution_required": false,
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/dino_triceratops.glb",
+   "title": "Triceratops",
+   "author": "Quaternius",
+   "source": "https://poly.pizza/m/IGvrUqGrRM",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution_required": false,
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/dino_parasaur.glb",
+   "title": "Parasaurolophus",
+   "author": "Quaternius",
+   "source": "https://poly.pizza/m/KeeQrrouRK",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution_required": false,
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/dino_stego.glb",
+   "title": "Stegosaurus",
+   "author": "Quaternius",
+   "source": "https://poly.pizza/m/eFcNbOlpvl",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution_required": false,
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/dino_apato.glb",
+   "title": "Apatosaurus",
+   "author": "Quaternius",
+   "source": "https://poly.pizza/m/fvo0x8Zk3z",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution_required": false,
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/robot_quaternius.glb",
+   "title": "Animated Robot",
+   "author": "Quaternius",
+   "source": "https://poly.pizza/m/QCm7qe9uNJ",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution_required": false,
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/robot_pm.glb",
+   "title": "Robot",
+   "author": "Polygonal Mind",
+   "source": "https://poly.pizza/m/ejDr8lRglP",
+   "licence": "CC0 1.0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attribution_required": false,
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/robot_tiff.glb",
+   "title": "toy robot",
+   "author": "Tiff Eidmann",
+   "source": "https://poly.pizza/m/5tzTpu3fNHs",
+   "licence": "CC-BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "attribution_required": true,
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/colored_pencil.glb",
+   "title": "Colored Pencil",
+   "author": "Zsky",
+   "source": "https://poly.pizza/m/ImjG2F9lbc",
+   "licence": "CC-BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "attribution_required": true,
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/pencil.glb",
+   "title": "Pencil",
+   "author": "Zsky",
+   "source": "https://poly.pizza/m/B1sopLfrVL",
+   "licence": "CC-BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "attribution_required": true,
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/scissors.glb",
+   "title": "Scissors",
+   "author": "Zsky",
+   "source": "https://poly.pizza/m/RRyFBBtM2K",
+   "licence": "CC-BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "attribution_required": true,
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/eraser_block.glb",
+   "title": "Eraser",
+   "author": "Zsky",
+   "source": "https://poly.pizza/m/MzfbMlOocQ",
+   "licence": "CC-BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "attribution_required": true,
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/globe.glb",
+   "title": "Globe",
+   "author": "jeremy",
+   "source": "https://poly.pizza/m/2445qv4neDQ",
+   "licence": "CC-BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "attribution_required": true,
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/gear.glb",
+   "title": "Gear",
+   "author": "Poly by Google",
+   "source": "https://poly.pizza/m/cMM3raHMCug",
+   "licence": "CC-BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "attribution_required": true,
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/gears_set.glb",
+   "title": "Gears",
+   "author": "Poly by Google",
+   "source": "https://poly.pizza/m/4hAw8zQHeMJ",
+   "licence": "CC-BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "attribution_required": true,
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/ruler.glb",
+   "title": "Ruler",
+   "author": "Poly by Google",
+   "source": "https://poly.pizza/m/3CqPcG3ATQs",
+   "licence": "CC-BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "attribution_required": true,
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/crayons.glb",
+   "title": "Crayons",
+   "author": "Poly by Google",
+   "source": "https://poly.pizza/m/6OwmHI56znP",
+   "licence": "CC-BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "attribution_required": true,
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/crayons_b.glb",
+   "title": "Crayons",
+   "author": "Jarlan Perez",
+   "source": "https://poly.pizza/m/7ei7pSGT0kS",
+   "licence": "CC-BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "attribution_required": true,
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/paint_brush.glb",
+   "title": "Paint brush",
+   "author": "jeremy",
+   "source": "https://poly.pizza/m/5Q3oOgvaZUR",
+   "licence": "CC-BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "attribution_required": true,
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/watercolor_set.glb",
+   "title": "Watercolor Set",
+   "author": "Don Carson",
+   "source": "https://poly.pizza/m/cAmECzmVE2_",
+   "licence": "CC-BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "attribution_required": true,
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/desk_toy.glb",
+   "title": "Desk Toy",
+   "author": "dook",
+   "source": "https://poly.pizza/m/EIxCyw3bcz",
+   "licence": "CC-BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "attribution_required": true,
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/paint_can.glb",
+   "title": "Paint Can",
+   "author": "Jarlan Perez",
+   "source": "https://poly.pizza/m/9pyBQ8e4tSy",
+   "licence": "CC-BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "attribution_required": true,
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/paint_kit.glb",
+   "title": "paint kit mini",
+   "author": "Tiff Eidmann",
+   "source": "https://poly.pizza/m/2_FO0E5vFOc",
+   "licence": "CC-BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "attribution_required": true,
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/toy_block.glb",
+   "title": "Toy Block",
+   "author": "GreatGavino",
+   "source": "https://poly.pizza/m/RtwMoLvuTl",
+   "licence": "CC-BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "attribution_required": true,
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/props/toy_train_b.glb",
+   "title": "Toy train",
+   "author": "Jair Trejo",
+   "source": "https://poly.pizza/m/2jFwyCzAAaP",
+   "licence": "CC-BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+   "attribution_required": true,
+   "changes": "recentred, rescaled, simplified, textures to webp, meshopt compressed, material set to glossy plastic"
+  },
+  {
+   "file": "public/tex/desk_oak_col.webp",
+   "title": "Oak Veneer 01",
+   "author": "Jenelle van Heerden",
+   "source": "https://polyhaven.com/a/oak_veneer_01",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "resized, webp, AO/rough packed into arm"
+  },
+  {
+   "file": "public/tex/desk_oak_nor.webp",
+   "title": "Oak Veneer 01",
+   "author": "Jenelle van Heerden",
+   "source": "https://polyhaven.com/a/oak_veneer_01",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "resized, webp, AO/rough packed into arm"
+  },
+  {
+   "file": "public/tex/desk_oak_arm.webp",
+   "title": "Oak Veneer 01",
+   "author": "Jenelle van Heerden",
+   "source": "https://polyhaven.com/a/oak_veneer_01",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "resized, webp, AO/rough packed into arm"
+  },
+  {
+   "file": "public/tex/painted_wood_col.webp",
+   "title": "Blue Painted Planks",
+   "author": "Rob Tuytel",
+   "source": "https://polyhaven.com/a/blue_painted_planks",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "resized, webp, AO/rough packed into arm"
+  },
+  {
+   "file": "public/tex/painted_wood_nor.webp",
+   "title": "Blue Painted Planks",
+   "author": "Rob Tuytel",
+   "source": "https://polyhaven.com/a/blue_painted_planks",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "resized, webp, AO/rough packed into arm"
+  },
+  {
+   "file": "public/tex/painted_wood_arm.webp",
+   "title": "Blue Painted Planks",
+   "author": "Rob Tuytel",
+   "source": "https://polyhaven.com/a/blue_painted_planks",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "resized, webp, AO/rough packed into arm"
+  },
+  {
+   "file": "public/tex/paper_col.webp",
+   "title": "Paper 002",
+   "author": "ambientCG (Lennart Demes)",
+   "source": "https://ambientcg.com/view?id=Paper002",
+   "licence": "CC0 1.0",
+   "licence_url": "https://docs.ambientcg.com/license/",
+   "changes": "resized, webp, AO/rough/metal packed into arm"
+  },
+  {
+   "file": "public/tex/paper_nor.webp",
+   "title": "Paper 002",
+   "author": "ambientCG (Lennart Demes)",
+   "source": "https://ambientcg.com/view?id=Paper002",
+   "licence": "CC0 1.0",
+   "licence_url": "https://docs.ambientcg.com/license/",
+   "changes": "resized, webp, AO/rough/metal packed into arm"
+  },
+  {
+   "file": "public/tex/paper_arm.webp",
+   "title": "Paper 002",
+   "author": "ambientCG (Lennart Demes)",
+   "source": "https://ambientcg.com/view?id=Paper002",
+   "licence": "CC0 1.0",
+   "licence_url": "https://docs.ambientcg.com/license/",
+   "changes": "resized, webp, AO/rough/metal packed into arm"
+  },
+  {
+   "file": "public/tex/cardboard_col.webp",
+   "title": "Cardboard 002",
+   "author": "ambientCG (Lennart Demes)",
+   "source": "https://ambientcg.com/view?id=Cardboard002",
+   "licence": "CC0 1.0",
+   "licence_url": "https://docs.ambientcg.com/license/",
+   "changes": "resized, webp, AO/rough/metal packed into arm"
+  },
+  {
+   "file": "public/tex/cardboard_nor.webp",
+   "title": "Cardboard 002",
+   "author": "ambientCG (Lennart Demes)",
+   "source": "https://ambientcg.com/view?id=Cardboard002",
+   "licence": "CC0 1.0",
+   "licence_url": "https://docs.ambientcg.com/license/",
+   "changes": "resized, webp, AO/rough/metal packed into arm"
+  },
+  {
+   "file": "public/tex/cardboard_arm.webp",
+   "title": "Cardboard 002",
+   "author": "ambientCG (Lennart Demes)",
+   "source": "https://ambientcg.com/view?id=Cardboard002",
+   "licence": "CC0 1.0",
+   "licence_url": "https://docs.ambientcg.com/license/",
+   "changes": "resized, webp, AO/rough/metal packed into arm"
+  },
+  {
+   "file": "public/tex/grass_col.webp",
+   "title": "Grass 004",
+   "author": "ambientCG (Lennart Demes)",
+   "source": "https://ambientcg.com/view?id=Grass004",
+   "licence": "CC0 1.0",
+   "licence_url": "https://docs.ambientcg.com/license/",
+   "changes": "resized, webp, AO/rough/metal packed into arm"
+  },
+  {
+   "file": "public/tex/grass_nor.webp",
+   "title": "Grass 004",
+   "author": "ambientCG (Lennart Demes)",
+   "source": "https://ambientcg.com/view?id=Grass004",
+   "licence": "CC0 1.0",
+   "licence_url": "https://docs.ambientcg.com/license/",
+   "changes": "resized, webp, AO/rough/metal packed into arm"
+  },
+  {
+   "file": "public/tex/grass_arm.webp",
+   "title": "Grass 004",
+   "author": "ambientCG (Lennart Demes)",
+   "source": "https://ambientcg.com/view?id=Grass004",
+   "licence": "CC0 1.0",
+   "licence_url": "https://docs.ambientcg.com/license/",
+   "changes": "resized, webp, AO/rough/metal packed into arm"
+  },
+  {
+   "file": "public/tex/felt_col.webp",
+   "title": "Fabric 034",
+   "author": "ambientCG (Lennart Demes)",
+   "source": "https://ambientcg.com/view?id=Fabric034",
+   "licence": "CC0 1.0",
+   "licence_url": "https://docs.ambientcg.com/license/",
+   "changes": "resized, webp, AO/rough/metal packed into arm"
+  },
+  {
+   "file": "public/tex/felt_nor.webp",
+   "title": "Fabric 034",
+   "author": "ambientCG (Lennart Demes)",
+   "source": "https://ambientcg.com/view?id=Fabric034",
+   "licence": "CC0 1.0",
+   "licence_url": "https://docs.ambientcg.com/license/",
+   "changes": "resized, webp, AO/rough/metal packed into arm"
+  },
+  {
+   "file": "public/tex/felt_arm.webp",
+   "title": "Fabric 034",
+   "author": "ambientCG (Lennart Demes)",
+   "source": "https://ambientcg.com/view?id=Fabric034",
+   "licence": "CC0 1.0",
+   "licence_url": "https://docs.ambientcg.com/license/",
+   "changes": "resized, webp, AO/rough/metal packed into arm"
+  },
+  {
+   "file": "public/tex/sand_col.webp",
+   "title": "Playground Sand",
+   "author": "eye-candy.xyz",
+   "source": "https://polyhaven.com/a/playground_sand",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "resized, webp, AO/rough packed into arm"
+  },
+  {
+   "file": "public/tex/sand_nor.webp",
+   "title": "Playground Sand",
+   "author": "eye-candy.xyz",
+   "source": "https://polyhaven.com/a/playground_sand",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "resized, webp, AO/rough packed into arm"
+  },
+  {
+   "file": "public/tex/sand_arm.webp",
+   "title": "Playground Sand",
+   "author": "eye-candy.xyz",
+   "source": "https://polyhaven.com/a/playground_sand",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "resized, webp, AO/rough packed into arm"
+  },
+  {
+   "file": "public/tex/plaster_col.webp",
+   "title": "White Plaster 02",
+   "author": "Rob Tuytel",
+   "source": "https://polyhaven.com/a/white_plaster_02",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "resized, webp, AO/rough packed into arm"
+  },
+  {
+   "file": "public/tex/plaster_nor.webp",
+   "title": "White Plaster 02",
+   "author": "Rob Tuytel",
+   "source": "https://polyhaven.com/a/white_plaster_02",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "resized, webp, AO/rough packed into arm"
+  },
+  {
+   "file": "public/tex/plaster_arm.webp",
+   "title": "White Plaster 02",
+   "author": "Rob Tuytel",
+   "source": "https://polyhaven.com/a/white_plaster_02",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "resized, webp, AO/rough packed into arm"
+  },
+  {
+   "file": "public/tex/tin_col.webp",
+   "title": "Metal 009",
+   "author": "ambientCG (Lennart Demes)",
+   "source": "https://ambientcg.com/view?id=Metal009",
+   "licence": "CC0 1.0",
+   "licence_url": "https://docs.ambientcg.com/license/",
+   "changes": "resized, webp, AO/rough/metal packed into arm"
+  },
+  {
+   "file": "public/tex/tin_nor.webp",
+   "title": "Metal 009",
+   "author": "ambientCG (Lennart Demes)",
+   "source": "https://ambientcg.com/view?id=Metal009",
+   "licence": "CC0 1.0",
+   "licence_url": "https://docs.ambientcg.com/license/",
+   "changes": "resized, webp, AO/rough/metal packed into arm"
+  },
+  {
+   "file": "public/tex/tin_arm.webp",
+   "title": "Metal 009",
+   "author": "ambientCG (Lennart Demes)",
+   "source": "https://ambientcg.com/view?id=Metal009",
+   "licence": "CC0 1.0",
+   "licence_url": "https://docs.ambientcg.com/license/",
+   "changes": "resized, webp, AO/rough/metal packed into arm"
+  },
+  {
+   "file": "public/tex/rubber_col.webp",
+   "title": "Rubber 004",
+   "author": "ambientCG (Lennart Demes)",
+   "source": "https://ambientcg.com/view?id=Rubber004",
+   "licence": "CC0 1.0",
+   "licence_url": "https://docs.ambientcg.com/license/",
+   "changes": "resized, webp, AO/rough/metal packed into arm"
+  },
+  {
+   "file": "public/tex/rubber_nor.webp",
+   "title": "Rubber 004",
+   "author": "ambientCG (Lennart Demes)",
+   "source": "https://ambientcg.com/view?id=Rubber004",
+   "licence": "CC0 1.0",
+   "licence_url": "https://docs.ambientcg.com/license/",
+   "changes": "resized, webp, AO/rough/metal packed into arm"
+  },
+  {
+   "file": "public/tex/rubber_arm.webp",
+   "title": "Rubber 004",
+   "author": "ambientCG (Lennart Demes)",
+   "source": "https://ambientcg.com/view?id=Rubber004",
+   "licence": "CC0 1.0",
+   "licence_url": "https://docs.ambientcg.com/license/",
+   "changes": "resized, webp, AO/rough/metal packed into arm"
+  },
+  {
+   "file": "public/tex/cork_col.webp",
+   "title": "Cork 002",
+   "author": "ambientCG (Lennart Demes)",
+   "source": "https://ambientcg.com/view?id=Cork002",
+   "licence": "CC0 1.0",
+   "licence_url": "https://docs.ambientcg.com/license/",
+   "changes": "resized, webp, AO/rough/metal packed into arm"
+  },
+  {
+   "file": "public/tex/cork_nor.webp",
+   "title": "Cork 002",
+   "author": "ambientCG (Lennart Demes)",
+   "source": "https://ambientcg.com/view?id=Cork002",
+   "licence": "CC0 1.0",
+   "licence_url": "https://docs.ambientcg.com/license/",
+   "changes": "resized, webp, AO/rough/metal packed into arm"
+  },
+  {
+   "file": "public/tex/cork_arm.webp",
+   "title": "Cork 002",
+   "author": "ambientCG (Lennart Demes)",
+   "source": "https://ambientcg.com/view?id=Cork002",
+   "licence": "CC0 1.0",
+   "licence_url": "https://docs.ambientcg.com/license/",
+   "changes": "resized, webp, AO/rough/metal packed into arm"
+  },
+  {
+   "file": "public/tex/denim_col.webp",
+   "title": "Denim Fabric",
+   "author": "Rob Tuytel",
+   "source": "https://polyhaven.com/a/denim_fabric",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "resized, webp, AO/rough packed into arm"
+  },
+  {
+   "file": "public/tex/denim_nor.webp",
+   "title": "Denim Fabric",
+   "author": "Rob Tuytel",
+   "source": "https://polyhaven.com/a/denim_fabric",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "resized, webp, AO/rough packed into arm"
+  },
+  {
+   "file": "public/tex/denim_arm.webp",
+   "title": "Denim Fabric",
+   "author": "Rob Tuytel",
+   "source": "https://polyhaven.com/a/denim_fabric",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "resized, webp, AO/rough packed into arm"
+  },
+  {
+   "file": "public/tex/hdri/kiara_interior_1k.hdr",
+   "title": "Kiara Interior",
+   "author": "Greg Zaal",
+   "source": "https://polyhaven.com/a/kiara_interior",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "none"
+  },
+  {
+   "file": "public/tex/hdri/lebombo_1k.hdr",
+   "title": "Lebombo",
+   "author": "Greg Zaal",
+   "source": "https://polyhaven.com/a/lebombo",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "none"
+  },
+  {
+   "file": "public/tex/hdri/photo_studio_loft_hall_1k.hdr",
+   "title": "Photo Studio Loft Hall",
+   "author": "Sergej Majboroda",
+   "source": "https://polyhaven.com/a/photo_studio_loft_hall",
+   "licence": "CC0 1.0",
+   "licence_url": "https://polyhaven.com/license",
+   "changes": "none"
+  }
+ ]
+}

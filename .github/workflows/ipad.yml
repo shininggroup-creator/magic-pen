@@ -1,0 +1,18 @@
+# 在苹果的 iPad 模拟器里（真 iPadOS + 真 Safari）打开公开网址，每一关点一点、拍一张；只看，不改任何东西
+name: ipad
+on:
+  workflow_dispatch:
+    inputs: { url: { required: true, type: string }, scenes: { required: false, type: string, default: "" } }
+permissions: { contents: read }
+jobs:
+  ipad:
+    runs-on: macos-15
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - run: xcrun simctl list devices available | grep -i ipad | head -20
+      - run: sudo safaridriver --enable
+      - run: python3 ci/ipad.py "${{ inputs.url }}" "${{ inputs.scenes }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: ipad-shots, path: shots, retention-days: 3 }

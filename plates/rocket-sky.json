@@ -1,0 +1,24 @@
+{
+ "pos": [
+  0,
+  3,
+  14
+ ],
+ "look": [
+  0,
+  0,
+  -1
+ ],
+ "fov": 36,
+ "aspect": 0.25626,
+ "w": 1024,
+ "h": 4008,
+ "near": 0.1,
+ "far": 200,
+ "sun": null,
+ "sunColor": null,
+ "set": "desk",
+ "variants": [
+  "colour"
+ ]
+}

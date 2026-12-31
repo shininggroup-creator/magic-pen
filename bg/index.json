@@ -1,0 +1,38 @@
+{
+  "room_day": {
+    "file": "room_day.webp",
+    "horizon": 0.67,
+    "avg": "#9F6633",
+    "light": "left"
+  },
+  "room_evening": {
+    "file": "room_evening.webp",
+    "horizon": 0.67,
+    "avg": "#784935",
+    "light": "right"
+  },
+  "room_night": {
+    "file": "room_night.webp",
+    "horizon": 0.67,
+    "avg": "#152B4D",
+    "light": "left"
+  },
+  "workshop": {
+    "file": "workshop.webp",
+    "horizon": 0.65,
+    "avg": "#A45B1A",
+    "light": "left"
+  },
+  "sky_paper": {
+    "file": "sky_paper.webp",
+    "horizon": 0.67,
+    "avg": "#0D1A2E",
+    "light": "left"
+  },
+  "garden": {
+    "file": "garden.webp",
+    "horizon": 0.67,
+    "avg": "#B48E3D",
+    "light": "left"
+  }
+}

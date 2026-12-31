@@ -1,0 +1,712 @@
+{
+ "desk_lamp": {
+  "file": "props/desk_lamp.glb",
+  "size": [
+   0.202,
+   0.893,
+   0.614
+  ],
+  "tris": 14063,
+  "note": "orange architect desk lamp."
+ },
+ "rubber_duck": {
+  "file": "props/rubber_duck.glb",
+  "size": [
+   0.067,
+   0.09,
+   0.095
+  ],
+  "tris": 4288,
+  "note": "yellow rubber duck toy."
+ },
+ "books_set": {
+  "file": "props/books_set.glb",
+  "size": [
+   0.551,
+   0.237,
+   0.163
+  ],
+  "tris": 14025,
+  "note": "row of encyclopedia books."
+ },
+ "pencils_pot": {
+  "file": "props/pencils_pot.glb",
+  "size": [
+   0.302,
+   0.164,
+   0.084
+  ],
+  "tris": 4412,
+  "note": "pencils, pens, eraser and metal pencil pot."
+ },
+ "circuit_board": {
+  "file": "props/circuit_board.glb",
+  "size": [
+   0.404,
+   0.078,
+   0.397
+  ],
+  "tris": 14430,
+  "note": "computer circuit board (repair mission)."
+ },
+ "screwdriver": {
+  "file": "props/screwdriver.glb",
+  "size": [
+   0.027,
+   0.209,
+   0.027
+  ],
+  "tris": 3412,
+  "note": "red screwdriver."
+ },
+ "magnifier": {
+  "file": "props/magnifier.glb",
+  "size": [
+   0.132,
+   0.272,
+   0.027
+  ],
+  "tris": 7240,
+  "note": "magnifying glass (zoom mission)."
+ },
+ "tape_measure": {
+  "file": "props/tape_measure.glb",
+  "size": [
+   0.041,
+   0.073,
+   0.169
+  ],
+  "tris": 2868,
+  "note": "tape measure."
+ },
+ "plant_small": {
+  "file": "props/plant_small.glb",
+  "size": [
+   0.168,
+   0.267,
+   0.185
+  ],
+  "tris": 8929,
+  "note": "small succulent in white pot."
+ },
+ "rock_a": {
+  "file": "props/rock_a.glb",
+  "size": [
+   0.169,
+   0.144,
+   0.32
+  ],
+  "tris": 14064,
+  "note": "rock (scale down for pebbles)."
+ },
+ "rock_b": {
+  "file": "props/rock_b.glb",
+  "size": [
+   0.074,
+   0.033,
+   0.145
+  ],
+  "tris": 12416,
+  "note": "flat rock."
+ },
+ "moon_rock": {
+  "file": "props/moon_rock.glb",
+  "size": [
+   0.212,
+   0.075,
+   0.112
+  ],
+  "tris": 14062,
+  "note": "grey moon rock (rocket mission)."
+ },
+ "chess_set": {
+  "file": "props/chess_set.glb",
+  "size": [
+   0.553,
+   0.112,
+   0.552
+  ],
+  "tris": 14016,
+  "note": "chess board with pieces."
+ },
+ "alarm_clock": {
+  "file": "props/alarm_clock.glb",
+  "size": [
+   0.132,
+   0.174,
+   0.067
+  ],
+  "tris": 8985,
+  "note": "twin-bell alarm clock."
+ },
+ "lightbulb": {
+  "file": "props/lightbulb.glb",
+  "size": [
+   0.06,
+   0.1,
+   0.06
+  ],
+  "tris": 4372,
+  "note": "light bulb (idea moment)."
+ },
+ "sticky_notes": {
+  "file": "props/sticky_notes.glb",
+  "size": [
+   0.35,
+   0.007,
+   0.209
+  ],
+  "tris": 666,
+  "note": "paper notepads and sticky notes."
+ },
+ "cardboard_box": {
+  "file": "props/cardboard_box.glb",
+  "size": [
+   0.387,
+   0.342,
+   0.516
+  ],
+  "tris": 14064,
+  "note": "taped cardboard box."
+ },
+ "compass": {
+  "file": "props/compass.glb",
+  "size": [
+   0.081,
+   0.087,
+   0.144
+  ],
+  "tris": 11645,
+  "note": "brass compass."
+ },
+ "multimeter": {
+  "file": "props/multimeter.glb",
+  "size": [
+   0.216,
+   0.279,
+   0.203
+  ],
+  "tris": 8948,
+  "note": "retro multimeter (circuit mission)."
+ },
+ "baseball": {
+  "file": "props/baseball.glb",
+  "size": [
+   0.074,
+   0.075,
+   0.075
+  ],
+  "tris": 10848,
+  "note": "baseball (bowling ball stand-in)."
+ },
+ "apple": {
+  "file": "props/apple.glb",
+  "size": [
+   0.098,
+   0.085,
+   0.096
+  ],
+  "tris": 7012,
+  "note": "red apple."
+ },
+ "wooden_elephant": {
+  "file": "props/wooden_elephant.glb",
+  "size": [
+   0.109,
+   0.096,
+   0.058
+  ],
+  "tris": 2752,
+  "note": "carved wooden toy elephant."
+ },
+ "pliers": {
+  "file": "props/pliers.glb",
+  "size": [
+   0.055,
+   0.18,
+   0.018
+  ],
+  "tris": 4540,
+  "note": "pliers."
+ },
+ "pocket_watch": {
+  "file": "props/pocket_watch.glb",
+  "size": [
+   0.058,
+   0.076,
+   0.016
+  ],
+  "tris": 14056,
+  "note": "pocket watch."
+ },
+ "clay_pot": {
+  "file": "props/clay_pot.glb",
+  "size": [
+   0.132,
+   0.11,
+   0.131
+  ],
+  "tris": 3080,
+  "note": "terracotta pot (pencil pot / plant pot)."
+ },
+ "wooden_crate": {
+  "file": "props/wooden_crate.glb",
+  "size": [
+   0.3,
+   0.127,
+   0.149
+  ],
+  "tris": 6576,
+  "note": "wooden toy chest / crate."
+ },
+ "garden_gnome": {
+  "file": "props/garden_gnome.glb",
+  "size": [
+   0.069,
+   0.16,
+   0.056
+  ],
+  "tris": 14064,
+  "note": "painted gnome figurine."
+ },
+ "horse_statue": {
+  "file": "props/horse_statue.glb",
+  "size": [
+   0.163,
+   0.22,
+   0.108
+  ],
+  "tris": 14062,
+  "note": "white porcelain horse."
+ },
+ "space_instrument": {
+  "file": "props/space_instrument.glb",
+  "size": [
+   0.41,
+   0.269,
+   0.204
+  ],
+  "tris": 13279,
+  "note": "vintage spacecraft instrument box."
+ },
+ "spray_cans": {
+  "file": "props/spray_cans.glb",
+  "size": [
+   0.158,
+   0.229,
+   0.066
+  ],
+  "tris": 5040,
+  "note": "two paint spray cans (paint shop)."
+ },
+ "notebook": {
+  "file": "props/notebook.glb",
+  "size": [
+   0.584,
+   0.025,
+   0.2
+  ],
+  "tris": 14062,
+  "note": "leather binder notebook."
+ },
+ "toy_racer": {
+  "file": "props/toy_racer.glb",
+  "size": [
+   0.06,
+   0.051,
+   0.1
+  ],
+  "tris": 1076,
+  "note": "toy race car (glossy toy material)."
+ },
+ "toy_monster_truck": {
+  "file": "props/toy_monster_truck.glb",
+  "size": [
+   0.086,
+   0.103,
+   0.12
+  ],
+  "tris": 1272,
+  "note": "toy monster truck (glossy toy material)."
+ },
+ "toy_truck": {
+  "file": "props/toy_truck.glb",
+  "size": [
+   0.073,
+   0.073,
+   0.12
+  ],
+  "tris": 1090,
+  "note": "toy truck (glossy toy material)."
+ },
+ "toy_vintage_racer": {
+  "file": "props/toy_vintage_racer.glb",
+  "size": [
+   0.063,
+   0.037,
+   0.1
+  ],
+  "tris": 1052,
+  "note": "toy vintage racer (glossy toy material)."
+ },
+ "toy_suv": {
+  "file": "props/toy_suv.glb",
+  "size": [
+   0.06,
+   0.058,
+   0.1
+  ],
+  "tris": 1110,
+  "note": "toy SUV (glossy toy material)."
+ },
+ "toy_cone": {
+  "file": "props/toy_cone.glb",
+  "size": [
+   0.034,
+   0.035,
+   0.034
+  ],
+  "tris": 66,
+  "note": "toy traffic cone (glossy toy material)."
+ },
+ "finish_gate": {
+  "file": "props/finish_gate.glb",
+  "size": [
+   0.25,
+   0.187,
+   0.048
+  ],
+  "tris": 104,
+  "note": "finish-line arch (glossy toy material)."
+ },
+ "toy_tree": {
+  "file": "props/toy_tree.glb",
+  "size": [
+   0.059,
+   0.1,
+   0.059
+  ],
+  "tris": 98,
+  "note": "toy tree (glossy toy material)."
+ },
+ "train_engine": {
+  "file": "props/train_engine.glb",
+  "size": [
+   0.088,
+   0.102,
+   0.16
+  ],
+  "tris": 1666,
+  "note": "toy steam locomotive (glossy toy material)."
+ },
+ "train_wagon_box": {
+  "file": "props/train_wagon_box.glb",
+  "size": [
+   0.062,
+   0.067,
+   0.14
+  ],
+  "tris": 1076,
+  "note": "toy box wagon (glossy toy material)."
+ },
+ "train_wagon_tank": {
+  "file": "props/train_wagon_tank.glb",
+  "size": [
+   0.072,
+   0.091,
+   0.14
+  ],
+  "tris": 1146,
+  "note": "toy tank wagon (glossy toy material)."
+ },
+ "toy_rocket": {
+  "file": "props/toy_rocket.glb",
+  "size": [
+   0.138,
+   0.3,
+   0.138
+  ],
+  "tris": 666,
+  "note": "toy rocket (stacked kit pieces) (glossy toy material)."
+ },
+ "toy_astronaut": {
+  "file": "props/toy_astronaut.glb",
+  "size": [
+   0.049,
+   0.08,
+   0.033
+  ],
+  "tris": 296,
+  "note": "toy astronaut figure (glossy toy material)."
+ },
+ "toy_rover": {
+  "file": "props/toy_rover.glb",
+  "size": [
+   0.093,
+   0.12,
+   0.109
+  ],
+  "tris": 172,
+  "note": "toy moon rover (glossy toy material)."
+ },
+ "dino_trex": {
+  "file": "props/dino_trex.glb",
+  "size": [
+   0.051,
+   0.098,
+   0.2
+  ],
+  "tris": 1820,
+  "note": "toy T-rex (glossy toy material). Animations: Armature|TRex_Attack, Armature|TRex_Death, Armature|TRex_Idle, Armature|TRex_Jump, Armature|TRex_Run, Armature|TRex_Walk."
+ },
+ "dino_raptor": {
+  "file": "props/dino_raptor.glb",
+  "size": [
+   0.03,
+   0.062,
+   0.15
+  ],
+  "tris": 1248,
+  "note": "toy velociraptor (glossy toy material). Animations: Armature|Velociraptor_Attack, Armature|Velociraptor_Death, Armature|Velociraptor_Idle, Armature|Velociraptor_Jump, Armature|Velociraptor_Run, Armature|Velociraptor_Walk."
+ },
+ "dino_triceratops": {
+  "file": "props/dino_triceratops.glb",
+  "size": [
+   0.052,
+   0.083,
+   0.18
+  ],
+  "tris": 1332,
+  "note": "toy triceratops (glossy toy material). Animations: Armature|Triceratops_Attack, Armature|Triceratops_Death, Armature|Triceratops_Idle, Armature|Triceratops_Jump, Armature|Triceratops_Run, Armature|Triceratops_Walk."
+ },
+ "dino_parasaur": {
+  "file": "props/dino_parasaur.glb",
+  "size": [
+   0.028,
+   0.086,
+   0.18
+  ],
+  "tris": 1412,
+  "note": "toy parasaurolophus (glossy toy material). Animations: Armature|Parasaurolophus_Attack, Armature|Parasaurolophus_Death, Armature|Parasaurolophus_Idle, Armature|Parasaurolophus_Jump, Armature|Parasaurolophus_Run, Armature|Parasaurolophus_Walk."
+ },
+ "dino_stego": {
+  "file": "props/dino_stego.glb",
+  "size": [
+   0.041,
+   0.092,
+   0.2
+  ],
+  "tris": 2282,
+  "note": "toy stegosaurus (glossy toy material). Animations: Armature|Stegosaurus_Attack, Armature|Stegosaurus_Death, Armature|Stegosaurus_Idle, Armature|Stegosaurus_Jump, Armature|Stegosaurus_Run, Armature|Stegosaurus_Walk."
+ },
+ "dino_apato": {
+  "file": "props/dino_apato.glb",
+  "size": [
+   0.032,
+   0.066,
+   0.28
+  ],
+  "tris": 1438,
+  "note": "toy long-neck dinosaur (glossy toy material). Animations: Armature|Apatosaurus_Attack, Armature|Apatosaurus_Idle, Armature|Apatosaurus_Jump, Armature|Apatosaurus_Run, Armature|Apatosaurus_Walk, Armature|Stegosaurus_Death."
+ },
+ "robot_quaternius": {
+  "file": "props/robot_quaternius.glb",
+  "size": [
+   0.294,
+   0.2,
+   0.116
+  ],
+  "tris": 3237,
+  "note": "toy robot (animated) (glossy toy material). Animations: RobotArmature|Robot_Dance, RobotArmature|Robot_Death, RobotArmature|Robot_Idle, RobotArmature|Robot_Jump, RobotArmature|Robot_No, RobotArmature|Robot_Punch, RobotArmature|Robot_Running, RobotArmature|Robot_Sitting, RobotArmature|Robot_Standing, RobotArmature|Robot_ThumbsUp, RobotArmature|Robot_Walking, RobotArmature|Robot_WalkJump, RobotArmature|Robot_Wave, RobotArmature|Robot_Yes."
+ },
+ "robot_pm": {
+  "file": "props/robot_pm.glb",
+  "size": [
+   0.056,
+   0.18,
+   0.158
+  ],
+  "tris": 2005,
+  "note": "toy robot (glossy toy material)."
+ },
+ "robot_tiff": {
+  "file": "props/robot_tiff.glb",
+  "size": [
+   0.121,
+   0.18,
+   0.056
+  ],
+  "tris": 2045,
+  "note": "tin-style toy robot (glossy toy material)."
+ },
+ "colored_pencil": {
+  "file": "props/colored_pencil.glb",
+  "size": [
+   0.013,
+   0.175,
+   0.013
+  ],
+  "tris": 60,
+  "note": "coloured pencil (glossy toy material)."
+ },
+ "pencil": {
+  "file": "props/pencil.glb",
+  "size": [
+   0.014,
+   0.19,
+   0.014
+  ],
+  "tris": 126,
+  "note": "pencil (glossy toy material)."
+ },
+ "scissors": {
+  "file": "props/scissors.glb",
+  "size": [
+   0.079,
+   0.13,
+   0.006
+  ],
+  "tris": 180,
+  "note": "kids scissors (glossy toy material)."
+ },
+ "eraser_block": {
+  "file": "props/eraser_block.glb",
+  "size": [
+   0.036,
+   0.05,
+   0.013
+  ],
+  "tris": 44,
+  "note": "eraser block (Smudge base shape) (glossy toy material)."
+ },
+ "globe": {
+  "file": "props/globe.glb",
+  "size": [
+   0.223,
+   0.3,
+   0.206
+  ],
+  "tris": 532,
+  "note": "desk globe (glossy toy material)."
+ },
+ "gear": {
+  "file": "props/gear.glb",
+  "size": [
+   0.06,
+   0.06,
+   0.012
+  ],
+  "tris": 880,
+  "note": "metal gear (glossy toy material)."
+ },
+ "gears_set": {
+  "file": "props/gears_set.glb",
+  "size": [
+   0.1,
+   0.008,
+   0.096
+  ],
+  "tris": 792,
+  "note": "gears set (glossy toy material)."
+ },
+ "ruler": {
+  "file": "props/ruler.glb",
+  "size": [
+   0.3,
+   0.001,
+   0.027
+  ],
+  "tris": 800,
+  "note": "wooden ruler (glossy toy material)."
+ },
+ "crayons": {
+  "file": "props/crayons.glb",
+  "size": [
+   0.108,
+   0.12,
+   0.014
+  ],
+  "tris": 1904,
+  "note": "crayons (glossy toy material)."
+ },
+ "crayons_b": {
+  "file": "props/crayons_b.glb",
+  "size": [
+   0.018,
+   0.12,
+   0.094
+  ],
+  "tris": 1560,
+  "note": "crayons (alt) (glossy toy material)."
+ },
+ "paint_brush": {
+  "file": "props/paint_brush.glb",
+  "size": [
+   0.2,
+   0.03,
+   0.03
+  ],
+  "tris": 208,
+  "note": "paint brush (glossy toy material)."
+ },
+ "watercolor_set": {
+  "file": "props/watercolor_set.glb",
+  "size": [
+   0.123,
+   0.069,
+   0.2
+  ],
+  "tris": 3218,
+  "note": "watercolour paint box (glossy toy material)."
+ },
+ "desk_toy": {
+  "file": "props/desk_toy.glb",
+  "size": [
+   0.104,
+   0.092,
+   0.15
+  ],
+  "tris": 2676,
+  "note": "desk toy (glossy toy material)."
+ },
+ "paint_can": {
+  "file": "props/paint_can.glb",
+  "size": [
+   0.092,
+   0.08,
+   0.084
+  ],
+  "tris": 524,
+  "note": "paint tin (glossy toy material)."
+ },
+ "paint_kit": {
+  "file": "props/paint_kit.glb",
+  "size": [
+   0.146,
+   0.114,
+   0.2
+  ],
+  "tris": 1810,
+  "note": "mini paint kit (glossy toy material)."
+ },
+ "toy_block": {
+  "file": "props/toy_block.glb",
+  "size": [
+   0.05,
+   0.05,
+   0.05
+  ],
+  "tris": 2328,
+  "note": "wooden letter block (glossy toy material)."
+ },
+ "toy_train_b": {
+  "file": "props/toy_train_b.glb",
+  "size": [
+   0.2,
+   0.06,
+   0.133
+  ],
+  "tris": 4072,
+  "note": "toy train (alt) (glossy toy material)."
+ }
+}

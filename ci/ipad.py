@@ -1,0 +1,48 @@
+#!/usr/bin/env python3
+"""用苹果自带的 safaridriver 控制 iPad 模拟器里的 Safari：每一关打开、等它就绪、点几下、拖一笔、拍照、收报错。
+用法：python3 ipad.py <网址> [关卡,关卡]"""
+import sys, json, time, base64, subprocess, urllib.request, os
+URL = sys.argv[1].rstrip('/') + '/'; WANT = [s for s in (sys.argv[2] if len(sys.argv) > 2 else '').split(',') if s]; P = 4723; os.makedirs('shots', exist_ok=True)
+def call(m, path, body=None, to=120):
+    q = urllib.request.Request(f'http://127.0.0.1:{P}{path}', None if body is None else json.dumps(body).encode(), {'Content-Type': 'application/json'}, method=m)
+    try: return json.load(urllib.request.urlopen(q, timeout=to))['value']
+    except urllib.error.HTTPError as e: raise RuntimeError(path + ' ' + e.read().decode()[:400])
+d = subprocess.Popen(['safaridriver', '-p', str(P)]); time.sleep(3); bad = 0; rep = {}
+CAP = {'browserName': 'Safari', 'platformName': 'iOS', 'safari:useSimulator': True, 'safari:deviceType': 'iPad'}
+try:
+    for k in range(4):
+        try: S = '/session/' + call('POST', '/session', {'capabilities': {'alwaysMatch': CAP}}, 400)['sessionId']; break
+        except Exception as e: print('开模拟器没成，再试', e); time.sleep(20)
+    js = lambda s, *a: call('POST', S + '/execute/sync', {'script': s, 'args': list(a)})
+    shot = lambda n: open(f'shots/{n}.png', 'wb').write(base64.b64decode(call('GET', S + '/screenshot')))
+    def touch(pts, ms=0):
+        A = [{'type': 'pointerMove', 'duration': 0, 'x': int(pts[0][0]), 'y': int(pts[0][1])}, {'type': 'pointerDown', 'button': 0}]
+        for x, y in pts[1:]: A.append({'type': 'pointerMove', 'duration': 40, 'x': int(x), 'y': int(y)})
+        A += [{'type': 'pause', 'duration': ms or 60}, {'type': 'pointerUp', 'button': 0}]
+        call('POST', S + '/actions', {'actions': [{'type': 'pointer', 'id': 'f1', 'parameters': {'pointerType': 'touch'}, 'actions': A}]})
+    call('POST', S + '/url', {'url': URL}); t0 = time.time(); info = {}
+    while time.time() - t0 < 180:
+        try: info = js('return window.G ? {ready: !!G.sceneReady, scene: G.scene && G.scene.id, w: innerWidth, h: innerHeight, dpr: devicePixelRatio, ua: navigator.userAgent, scenes: Object.keys(G.scenes || {})} : {}')
+        except Exception as e: info = {'err': str(e)}
+        if info.get('ready'): break
+        time.sleep(2)
+    print('首页', round(time.time() - t0), '秒', json.dumps(info, ensure_ascii=False)[:600]); shot('00-first'); time.sleep(4); shot('01-first')
+    L = WANT or info.get('scenes') or ['home']
+    for m in L:
+        try:
+            call('POST', S + '/url', {'url': URL + '?m=' + m + '&seed=1'}); t0 = time.time(); ok = False
+            while time.time() - t0 < 120:
+                if js('return !!(window.G && G.sceneReady)'): ok = True; break
+                time.sleep(1.5)
+            js('window.__e = []; addEventListener("error", e => __e.push(String(e.message))); addEventListener("unhandledrejection", e => __e.push(String(e.reason)));')
+            time.sleep(5); shot(m + '-1'); W, H = info.get('w', 1024), info.get('h', 768)
+            touch([(W * .5, H * .5)]); time.sleep(2); touch([(W * (.35 + i * .02), H * (.55 - (i % 5) * .02)) for i in range(16)]); time.sleep(4); shot(m + '-2')
+            r = js('return {scene: G.scene && G.scene.id, errs: window.__e, lost: !!G.lost, lv: G.lv, fps: Math.round(G.stats.fps || 0), audio: G.audio.ctx && G.audio.ctx.state}'); r['load'] = round(time.time() - t0); r['ok'] = ok; rep[m] = r; bad += (not ok) + bool(r['errs'])
+        except Exception as e: rep[m] = {'ok': False, 'err': str(e)[:300]}; bad += 1
+        print(m, json.dumps(rep[m], ensure_ascii=False), flush=True)
+finally:
+    json.dump(rep, open('shots/report.json', 'w'), ensure_ascii=False, indent=1)
+    try: call('DELETE', S)
+    except Exception: pass
+    d.terminate()
+print('有问题的', bad); sys.exit(1 if bad else 0)

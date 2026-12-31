@@ -1,0 +1,144 @@
+{
+  "files": [
+    {
+      "file": "public/bg/room_day.webp",
+      "note": "AI-generated (OpenAI image model), made for this game"
+    },
+    {
+      "file": "public/bg/room_evening.webp",
+      "note": "AI-generated (OpenAI image model), made for this game"
+    },
+    {
+      "file": "public/bg/room_night.webp",
+      "note": "AI-generated (OpenAI image model), made for this game"
+    },
+    {
+      "file": "public/bg/workshop.webp",
+      "note": "AI-generated (OpenAI image model), made for this game"
+    },
+    {
+      "file": "public/bg/sky_paper.webp",
+      "note": "AI-generated (OpenAI image model), made for this game"
+    },
+    {
+      "file": "public/bg/garden.webp",
+      "note": "AI-generated (OpenAI image model), made for this game"
+    },
+    {
+      "file": "public/ui/paper.webp",
+      "note": "AI-generated (OpenAI image model), made for this game"
+    },
+    {
+      "file": "public/ui/desk_top.webp",
+      "note": "AI-generated (OpenAI image model), made for this game"
+    },
+    {
+      "file": "public/ui/cover.webp",
+      "note": "AI-generated (OpenAI image model), made for this game"
+    },
+    {
+      "file": "public/ui/icon.png",
+      "note": "AI-generated (OpenAI image model), made for this game"
+    },
+    {
+      "file": "public/plates/town.webp",
+      "note": "AI-generated (OpenAI image model) from our own 3D layout, made for this game"
+    },
+    {
+      "file": "public/plates/town-white.webp",
+      "note": "AI-generated (OpenAI image model) from our own 3D layout, made for this game"
+    },
+    {
+      "file": "public/plates/town-evening.webp",
+      "note": "AI-generated (OpenAI image model) from our own 3D layout, made for this game"
+    },
+    {
+      "file": "public/plates/town-evening-white.webp",
+      "note": "AI-generated (OpenAI image model) from our own 3D layout, made for this game"
+    },
+    {
+      "file": "public/plates/robot-stage.webp",
+      "note": "AI-generated (OpenAI image model) from our own 3D layout, made for this game"
+    },
+    {
+      "file": "public/plates/keys.webp",
+      "note": "AI-generated (OpenAI image model) from our own 3D layout, made for this game"
+    },
+    {
+      "file": "public/plates/keys-white.webp",
+      "note": "Derived from public/plates/keys.webp (AI-generated, OpenAI image model, made for this game): greyscale plaster version made locally with ImageMagick"
+    },
+    {
+      "file": "public/plates/track.webp",
+      "note": "AI-generated (OpenAI image model) from our own 3D layout, made for this game"
+    },
+    {
+      "file": "public/plates/track-port.webp",
+      "note": "AI-generated (OpenAI image model) from our own 3D layout, made for this game"
+    },
+    {
+      "file": "public/plates/bridge-bg.webp",
+      "note": "AI-generated (OpenAI image model) from our own 3D layout, made for this game"
+    },
+    {
+      "file": "public/plates/rocket-pad.webp",
+      "note": "AI-generated (OpenAI image model) from our own 3D layout, made for this game"
+    },
+    {
+      "file": "public/plates/rocket-sky.webp",
+      "note": "AI-generated (OpenAI image model) from our own 3D layout, made for this game"
+    },
+    {
+      "file": "public/plates/licence.webp",
+      "note": "AI-generated (OpenAI image model) from our own 3D layout, made for this game"
+    },
+    {
+      "file": "public/plates/learn.webp",
+      "note": "AI-generated (OpenAI image model) from our own 3D layout, made for this game"
+    },
+    {
+      "file": "public/plates/licence-port.webp",
+      "note": "AI-generated (OpenAI image model) from our own 3D layout, made for this game"
+    },
+    {
+      "file": "public/plates/finale.webp",
+      "note": "AI-generated (OpenAI image model) from our own 3D layout, made for this game"
+    },
+    {
+      "file": "public/plates/finale-white.webp",
+      "note": "AI-generated (OpenAI image model) from our own 3D layout, made for this game"
+    },
+    {
+      "file": "public/plates/finale-dusk-evening.webp",
+      "note": "AI-generated (OpenAI image model) from our own 3D layout, made for this game"
+    },
+    {
+      "file": "public/plates/orders.webp",
+      "note": "AI-generated (OpenAI image model) from our own 3D layout, made for this game"
+    },
+    {
+      "file": "public/plates/studio.webp",
+      "note": "AI-generated (OpenAI image model) from our own 3D layout, made for this game"
+    },
+    {
+      "file": "public/plates/herd-bg.webp",
+      "note": "AI-generated (OpenAI image model) from our own 3D layout, made for this game"
+    },
+    {
+      "file": "public/tex/monster-room.webp",
+      "note": "AI-generated (OpenAI image model), made for this game: out-of-focus child's room behind the monster slingshot range"
+    },
+    {
+      "file": "public/plates/paint.webp",
+      "note": "AI-generated (OpenAI image model) from our own 3D layout, made for this game"
+    },
+    {
+      "file": "public/plates/paint-evening.webp",
+      "note": "AI-generated (OpenAI image model) from our own 3D layout, made for this game"
+    },
+    {
+      "file": "public/plates/licence-lap.webp",
+      "note": "AI-generated (OpenAI image model) from our own 3D layout, made for this game"
+    }
+  ]
+}
