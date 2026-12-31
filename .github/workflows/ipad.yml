@@ -2,11 +2,11 @@
 name: ipad
 on:
   workflow_dispatch:
-    inputs: { url: { required: true, type: string }, scenes: { required: false, type: string, default: "" } }
+    inputs: { url: { required: true, type: string }, scenes: { required: false, type: string, default: "" }, os: { required: false, type: string, default: "macos-15" } }
 permissions: { contents: read }
 jobs:
   ipad:
-    runs-on: macos-15
+    runs-on: ${{ inputs.os }}
     timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
